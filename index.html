@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday, Priya ✨</title>
+  <meta name="description" content="A cinematic, highly interactive birthday celebration page crafted exclusively for Priya."/>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Petals Fall Field -->
+  <div class="petals-container" id="petals"></div>
+
+  <!-- ── 🎂 CANDLE BLOWING CEREMONY OVERLAY ── -->
+  <div id="candle-overlay">
+    <div class="intro-title">Priya ✦</div>
+    <div class="intro-subtitle">Make a wish & blow out the candles</div>
+    
+    <div class="cake-wrapper">
+      <div class="cake-stand"></div>
+      <div class="cake">
+        <!-- Cream swirls on top -->
+        <div class="swirls">
+          <div class="swirl"></div>
+          <div class="swirl"></div>
+          <div class="swirl"></div>
+          <div class="swirl"></div>
+          <div class="swirl"></div>
+          <div class="swirl"></div>
+          <div class="swirl"></div>
+        </div>
+        
+        <!-- Frosting decoration -->
+        <div class="cake-frosting">
+          <div class="frosting-drip"></div>
+          <div class="frosting-drip"></div>
+          <div class="frosting-drip"></div>
+          <div class="frosting-drip"></div>
+          <div class="frosting-drip"></div>
+          <div class="frosting-drip"></div>
+        </div>
+        
+        <!-- Candles row -->
+        <div class="candles-row">
+          <div class="candle-container" id="c1">
+            <div class="flame"></div>
+            <div class="candle-wick"></div>
+            <div class="candle-body"></div>
+          </div>
+          <div class="candle-container" id="c2">
+            <div class="flame"></div>
+            <div class="candle-wick"></div>
+            <div class="candle-body"></div>
+          </div>
+          <div class="candle-container" id="c3">
+            <div class="flame"></div>
+            <div class="candle-wick"></div>
+            <div class="candle-body"></div>
+          </div>
+          <div class="candle-container" id="c4">
+            <div class="flame"></div>
+            <div class="candle-wick"></div>
+            <div class="candle-body"></div>
+          </div>
+          <div class="candle-container" id="c5">
+            <div class="flame"></div>
+            <div class="candle-wick"></div>
+            <div class="candle-body"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <button class="instruction-btn" id="blow-all-trigger" aria-label="Celebrate instantly">Blow out all candles</button>
+  </div>
+
+  <!-- ── HERO SECTION ── -->
+  <section class="hero" id="hero-section">
+    <div class="hero-left">
+      <div class="eyebrow" style="opacity:1;">A celebration for someone extraordinary</div>
+      <h1 style="opacity:1;">
+        Happy<br>
+        <em>Birthday,</em>
+        Priya
+      </h1>
+      <div class="hero-divider" style="opacity:1;">
+        <div class="line"></div>
+        <div class="diamond"></div>
+        <div class="line"></div>
+      </div>
+      <p class="hero-subtitle" style="opacity:1;">
+        Today the universe pauses to celebrate
+        the day you decided to exist — and we are endlessly, wonderfully glad you did.
+      </p>
+      <div class="hero-date" style="opacity:1;">May 20 · Your most beautiful year yet</div>
+    </div>
+    <div class="hero-right" style="opacity:1;">
+      <div class="hero-main-frame">
+        <img
+          src="images/priya_portrait.jpg"
+          alt="Priya's Birthday Portrait"
+          loading="eager"
+        />
+        <div class="hero-overlay-gradient"></div>
+        <div class="hero-badge-floating">
+          <div class="big">✦</div>
+          <div class="small">Your day</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 📸 INTERACTIVE MEMORIES POLAROID STACK ── -->
+  <section class="memories-section">
+    <div class="memories-inner">
+      <div class="gallery-intro">
+        <div class="section-eyebrow">The moments that made you</div>
+        <h2 class="section-title">A life<br><em>beautifully</em> lived</h2>
+        <p class="gallery-intro-text">
+          Some moments are too beautiful to stay locked in simple grids. Priya, drag these memories around, throw them off, or flip them over to discover the hidden letters on the back.
+        </p>
+        <div class="stack-controls">
+          <button class="ctrl-btn" id="btn-prev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+          </button>
+          <button class="ctrl-btn" id="btn-next" aria-label="Next photo">
+            <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+          </button>
+        </div>
+      </div>
+      
+      <div class="stack-viewport">
+        <div class="polaroid-stack-container" id="polaroid-stack">
+          <!-- Dynamic polaroid cards will be loaded here via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 🤫 INTERACTIVE SCRATCH COMPLIMENT CARD ── -->
+  <section class="compliment-section">
+    <div class="compliment-inner">
+      <div class="section-eyebrow" style="color: var(--rose);">A daily fortune</div>
+      <h2 class="section-title" style="color: var(--dark); margin-bottom: 1.5rem;">A little secret<br><em>just for you</em></h2>
+      <p class="scratch-helper-text">Priya, use your mouse or finger to scratch off the silver layer and reveal a heartwarming compliment.</p>
+      
+      <div class="scratch-card-wrapper">
+        <!-- Revealed message underneath -->
+        <div class="scratch-secret-content">
+          <div class="secret-icon">💖</div>
+          <div class="secret-title">Written for you</div>
+          <div class="secret-body">Your kindness is a quiet force that makes the world infinitely warmer.</div>
+        </div>
+        
+        <!-- Interactive scratch layer -->
+        <canvas class="scratch-canvas" id="scratch-card-canvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ✍️ MULTI-CHAPTER MEMORY BOOK LETTER ── */ -->
+  <section class="letter-section">
+    <div class="letter-inner-box" id="letter-box">
+      <div class="letter-bracket br-tl"></div>
+      <div class="letter-bracket br-tr"></div>
+      <div class="letter-bracket br-bl"></div>
+      <div class="letter-bracket br-br"></div>
+      
+      <div class="letter-header-stamp">
+        <span class="stamp-label">Love</span>
+      </div>
+      
+      <div class="letter-tabs">
+        <button class="tab-btn active" data-chapter="spark">The Spark</button>
+        <button class="tab-btn" data-chapter="adventures">The Adventures</button>
+        <button class="tab-btn" data-chapter="future">The Future</button>
+      </div>
+      
+      <div class="letter-date-meta">May 20, 2026 — A journal for you</div>
+      
+      <div class="letter-skip-helper" id="letter-skip-trigger" title="Click to reveal all text instantly">
+        ✦ Click inside the letter box to read instantly
+      </div>
+      
+      <!-- Typewriter re-writes this block dynamically -->
+      <div class="typewriter-content-container" id="letter-typewriter-body">
+        <!-- Filled by JS -->
+      </div>
+      
+      <div class="letter-signature-block">
+        With all the love,
+        <small>Someone who truly means every word</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ⏳ TIMELINE SECTION ── -->
+  <section class="timeline-section">
+    <div class="timeline-bg-shape"></div>
+    <div class="timeline-inner-wrapper">
+      <div class="timeline-header">
+        <h2>The story of<br><em>you</em></h2>
+      </div>
+      
+      <div class="timeline-inner-wrapper" id="timeline-wrapper">
+        <!-- Dynamic nodes loaded here via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 🎥 CINEMATIC QUOTE SECTION ── -->
+  <section class="quote-panel">
+    <div class="quote-watermark">Priya</div>
+    <div class="quote-pane-inner">
+      <span class="quote-graphic">“</span>
+      <blockquote style="font-weight: 300;">
+        She is <em>rare</em> — the kind of person the world quietly rearranges itself around, just to be near her light.
+      </blockquote>
+      <div class="quote-author">— Written for you, on your day</div>
+    </div>
+  </section>
+
+  <!-- ── 🎵 PLAYLIST MUSIC PLAYER WIDGET ── -->
+  <div id="music-player-widget">
+    <div id="music-dashboard">
+      <div class="spinning-disc"></div>
+      <div class="song-details-pane">
+        <span class="meta-title">Tum Hi Ho</span>
+        <span class="meta-artist">Arijit Singh</span>
+      </div>
+      
+      <!-- Custom Waveform Canvas visualizer -->
+      <canvas class="live-visualizer-canvas" id="visualizer-canvas" width="65" height="24"></canvas>
+      
+      <!-- Playlist Selector -->
+      <div class="playlist-dropdown-wrapper">
+        <select class="playlist-select-element" id="playlist-select" aria-label="Select background song">
+          <option value="0">Tum Hi Ho</option>
+          <option value="1">Happy Birthday</option>
+          <option value="2">Ambient Piano</option>
+          <option value="3">La Vie En Rose</option>
+        </select>
+      </div>
+      
+      <!-- Volume Slider -->
+      <div class="volume-bar-widget">
+        <span class="vol-symbol">♪</span>
+        <input type="range" class="vol-slider-input" id="music-vol" min="0" max="1" step="0.05" value="0.6" aria-label="Volume controller"/>
+      </div>
+    </div>
+    
+    <button id="music-trigger-btn" aria-label="Play or pause soundtrack" title="Play birthday music">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="white"/></svg>
+    </button>
+  </div>
+
+  <!-- ── ✦ FINALE SHOWDOWN ── -->
+  <section class="finale-section">
+    <canvas id="confetti-engine-canvas"></canvas>
+    <div class="finale-radial-glow"></div>
+    <div class="finale-ring-lines">
+      <div class="ring-line rl-1"></div>
+      <div class="ring-line rl-2"></div>
+      <div class="ring-line rl-3"></div>
+    </div>
+    <h2 class="finale-title">
+      Here's to you,
+      <strong>Priya ✦</strong>
+    </h2>
+    <div class="finale-action-trigger">
+      <button class="instruction-btn" id="blossom-shower-trigger" style="margin-top: 1rem; border-color: rgba(242,184,195,0.4);">Shower of Blossoms 🌸</button>
+    </div>
+    <div class="finale-meta-credit">Made with love · MemoryMint · memorymint.in</div>
+  </section>
+
+  <!-- JS Engine -->
+  <script src="js/app.js"></script>
+  <script>
+    // Manual Blow Out all candles helper
+    document.getElementById("blow-all-trigger").addEventListener("click", () => {
+      const candles = document.querySelectorAll(".candle-container");
+      candles.forEach(c => {
+        if (!c.classList.contains("blown")) {
+          c.click();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
